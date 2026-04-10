@@ -1,0 +1,17 @@
+[project]
+name = "squeeze"
+version = "0.1.0"
+description = "Queued HEVC video transcoding with ffmpeg"
+requires-python = ">=3.12"
+dependencies = [
+    "typer>=0.15.0",
+    "rich>=13.7.0",
+    "tomli-w>=1.0.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project.scripts]
+squeeze = "squeeze.cli:app"
